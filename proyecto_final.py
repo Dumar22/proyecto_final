@@ -1,4 +1,4 @@
-# Proyecto Boleteria de cine
+# Proyecto Boleteria de cine, OE
 
 DESCUENTO = 0.15
 TOTAL_PUESTOS = 12
@@ -9,7 +9,6 @@ funciones = {
     3: {"nombre": "Misterio", "precio": 18000, "ocupados": []}
 }
 compras = []
-
 
 def pedir_entero(mensaje, minimo, maximo):
     while True:
@@ -218,7 +217,6 @@ def menu():
         else:
             print("Gracias por utilizar el sistema.")
             break
-
 
 if __name__ == "__main__":
     menu()
